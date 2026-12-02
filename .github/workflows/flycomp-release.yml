@@ -114,4 +114,4 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release edit "${{ needs.create-release.outputs.version }}" --prerelease --draft=false --repo HalFrgrd/flycomp
+          gh release edit "${{ needs.create-release.outputs.version }}" --prerelease --draft=false --repo "${{ github.repository }}"
